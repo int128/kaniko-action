@@ -13,7 +13,7 @@
   "devDependencies": {
     "@biomejs/biome": "2.6.11",
     "@tsconfig/node24": "24.0.6",
-    "@types/node": "24.19.4",
+    "@types/node": "24.19.5",
     "@vercel/ncc": "0.45.1",
     "pnpm": "12.29.0",
     "typescript": "6.0.3",
