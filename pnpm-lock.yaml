@@ -202,8 +202,8 @@ importers:
         specifier: 24.19.4
         version: 24.19.4
       '@vercel/ncc':
-        specifier: 0.45.0
-        version: 0.45.0
+        specifier: 0.45.1
+        version: 0.45.1
       pnpm:
         specifier: 12.29.0
         version: 12.29.0
@@ -536,8 +536,8 @@ packages:
   '@types/node@24.19.4':
     resolution: {integrity: sha512-s04odlR3ksJrLu7QLi+pddkWLD0RmSbcP9KuWn2/ozQKAp/YgwBC/6x9kJj8yAzZnGPfxePm7zm7nysVPCRagw==}
 
-  '@vercel/ncc@0.45.0':
-    resolution: {integrity: sha512-8zPi1yO2mHpoKTD+e+Bf0ZT3e+sWHSOyGapm9s7b5R0gxJi3CiFTqmeQiMEyu6ejrz2s09M8JkEoUaTWjBJPQQ==}
+  '@vercel/ncc@0.45.1':
+    resolution: {integrity: sha512-hLLY3cTTbbTWDp2s358gihg7ALksYsd+CmwEC1vweK78kL4M30VZg5Uwqw9y0LwZmF0Awtbt/7ZQI54gWja9Ug==}
     hasBin: true
 
   '@vitest/mocker@5.1.2':
@@ -1041,7 +1041,7 @@ snapshots:
     dependencies:
       undici-types: 7.24.6
 
-  '@vercel/ncc@0.45.0': {}
+  '@vercel/ncc@0.45.1': {}
 
   '@vitest/mocker@5.1.2(vite@8.3.8(@types/node@24.19.4))':
     dependencies:
