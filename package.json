@@ -16,7 +16,7 @@
     "@types/node": "24.19.5",
     "@vercel/ncc": "0.45.1",
     "pnpm": "12.31.0",
-    "typescript": "6.0.3",
+    "typescript": "7.1.2",
     "vitest": "5.1.2"
   },
   "packageManager": "pnpm@12.31.0"
